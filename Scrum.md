@@ -1,4 +1,6 @@
 **January 17,2020**
+
+
    Our first meeting was after the tutorial with duration of half an our. During the scrum, we get to know each other and 
  also discussed each team members previous experience regarding web based application.
    For our communication purpose of the Totally_Not_Instagram project, we decided to use slack.
