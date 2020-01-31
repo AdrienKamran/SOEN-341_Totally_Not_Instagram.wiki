@@ -22,6 +22,7 @@ SUMMARY OF 29/1/20 MEETING:
   * The Your Friends tab (Static)
 
 ![](HomePage.png)
+![84024184_563256564401331_1441866739410272256_n](https://user-images.githubusercontent.com/50927558/73581756-5dd0d780-4458-11ea-9454-7b3705e20ce9.png)
 
 4) Your Profile
   * Profile URL : https://www.instagram.com/yourUsername/
@@ -35,6 +36,7 @@ SUMMARY OF 29/1/20 MEETING:
   * Post (3 columns)
 
 ![](ProfilePage.png)
+![83659841_162207861875047_5089403496910815232_n](https://user-images.githubusercontent.com/50927558/73581717-2feb9300-4458-11ea-8dd8-11c9342f8917.png)
 
 5) One post
   * Static navigation bar at the top of the page
@@ -47,6 +49,7 @@ SUMMARY OF 29/1/20 MEETING:
   * Line separate each comments
 
 ![](Post.png)
+![84333681_596169681237275_4801455725312212992_n](https://user-images.githubusercontent.com/50927558/73581773-66291280-4458-11ea-8a94-7cf66315ca83.png)
 
 => Followers/following numbers should be clickable which then leads to pop up or web page which shows the lists
 
