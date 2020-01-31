@@ -1,4 +1,4 @@
-**January 17, 2020**
+## **January 17, 2020**
 
 
    Our first meeting was after the tutorial with duration of half an our. During the scrum, we get to know each other and 
@@ -11,7 +11,7 @@
 
 ***
 
-**January 24, 2020**
+## **January 24, 2020**
 
 Our second meeting took place after our scheduled TA meeting, the same day. The following topics were covered:
 * Confirmation of additional features: "like" system, image pinning system.
@@ -22,7 +22,7 @@ Our second meeting took place after our scheduled TA meeting, the same day. The 
 
 ***
 
-**January 29, 2020**
+## **January 29, 2020**
 
 => Initial layout of web pages confirmed, includes:-
 
@@ -78,13 +78,13 @@ Our second meeting took place after our scheduled TA meeting, the same day. The 
 
 ***
 
-**January 31, 2020**
+## **January 31, 2020**
 
-ATTENDEES: 
+**ATTENDEES:** 
 
 Muhammad, Qandeel, Sarah, Kevin, Adrien
 
-SUMMARY OF EVENTS:
+**SUMMARY OF EVENTS:**
 
 * Due to late registration issues, David will no longer be contributing to the project.
 * Our TA covered our progress by going over our GitHub repository. We clarified how our issues were being assigned and handled by using a point system. As issues are closed, progress towards each sprint milestone is recorded.
