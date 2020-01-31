@@ -10,7 +10,7 @@ SUMMARY OF 29/1/20 MEETING:
   * A form containing a text input for username, password and confirm password (with a responsive conflict checker
     in case username is taken)
   * A Sign Up button (at the bottom)
-  * On sign up, shows succes/fail response, then redirects to login on success
+  * On sign up, shows success/fail response, then redirects to login on success
 
 3) Home feed
   * Static navigation bar (follows the page) at the top of the page contains:
@@ -43,7 +43,7 @@ SUMMARY OF 29/1/20 MEETING:
   * Display the number of likes below the picture, on the right half
   * Display caption below the user’s Username and the numbers of likes
   * Display Comments sections below the caption
-  * The UserName of the user that commented has bold writting
+  * The Username of the user that commented has bold writing
   * Line separate each comments
 
 ![](Post.png)
