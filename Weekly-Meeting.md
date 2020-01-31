@@ -22,7 +22,7 @@ Our second meeting took place after our scheduled TA meeting, the same day. The 
 
 ***
 
-**January 29, 2020:
+**January 29, 2020**
 
 => Initial layout of web pages confirmed, includes:-
 
@@ -75,3 +75,5 @@ Our second meeting took place after our scheduled TA meeting, the same day. The 
 => Followers/following numbers should be clickable which then leads to pop up or web page which shows the lists
 
 => Shared some useful Django tutorials 
+
+***
