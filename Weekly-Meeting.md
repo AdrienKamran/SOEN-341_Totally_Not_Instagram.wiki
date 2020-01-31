@@ -77,3 +77,12 @@ Our second meeting took place after our scheduled TA meeting, the same day. The 
 => Shared some useful Django tutorials 
 
 ***
+
+**January 31, 2020**
+ATTENDEES: 
+Muhammad, Qandeel, Sarah, Kevin, Adrien
+SUMMARY OF EVENTS:
+* Due to late registration issues, David will no longer be contributing to the project.
+* Our TA covered our progress by going over our GitHub repository. We clarified how our issues were being assigned and handled by using a point system. As issues are closed, progress towards each sprint milestone is recorded.
+* The Django project/application back-end will be initialized by Muhammad, then pushed to pre-master when it is ready. This will allow everyone else to fetch the project structure and work simultaneously on the requested features, starting with user creation and authentication (login, register, logout).
+* User stories will be given more depth with the addition of sub-user stories. This is to fulfill the TA's request.
