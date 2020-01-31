@@ -40,7 +40,7 @@ Our second meeting took place after our scheduled TA meeting, the same day. The 
   * Static navigation bar (follows the page) at the top of the page contains:
   * The Home button (at the far left)
   * The Settings button (first element on the right)
-  * The notifications (like/follow) button (second element on the right)
+  * The notifications (like/follow) button (second element on the right), displayed chronologically as a drop-down
   * The Your Profile button (last element on the right)
   * The Time Line scroll on the left half of the page
   * The Your Friends tab (Static)
