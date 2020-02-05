@@ -90,3 +90,14 @@ Muhammad, Qandeel, Sarah, Kevin, Adrien
 * Our TA covered our progress by going over our GitHub repository. We clarified how our issues were being assigned and handled by using a point system. As issues are closed, progress towards each sprint milestone is recorded.
 * The Django project/application back-end will be initialized by Muhammad, then pushed to pre-master when it is ready. This will allow everyone else to fetch the project structure and work simultaneously on the requested features, starting with user creation and authentication (login, register, logout).
 * User stories will be given more depth with the addition of sub-user stories. This is to fulfill the TA's request.
+
+## **February 5, 2020**
+
+**ATTENDEES:** 
+
+Muhammad, Qandeel, Sarah, Adrien
+
+**SUMMARY OF EVENTS:**
+
+* We covered this week's progress. In particular, the project structure has been solidified; the landing page now has its dedicated app directory in Django.
+* The next step will be to integrate the login and registration HTML files as Django apps. In parallel, the back-end for user registration will be handled through SQLite. These will both be accomplished (ideally) by the weekend of the 8th of February.
