@@ -91,6 +91,8 @@ Muhammad, Qandeel, Sarah, Kevin, Adrien
 * The Django project/application back-end will be initialized by Muhammad, then pushed to pre-master when it is ready. This will allow everyone else to fetch the project structure and work simultaneously on the requested features, starting with user creation and authentication (login, register, logout).
 * User stories will be given more depth with the addition of sub-user stories. This is to fulfill the TA's request.
 
+***
+
 ## **February 5, 2020**
 
 **ATTENDEES:** 
