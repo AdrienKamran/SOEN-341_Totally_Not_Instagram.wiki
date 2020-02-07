@@ -103,3 +103,17 @@ Muhammad, Qandeel, Sarah, Adrien
 
 * We covered this week's progress. In particular, the project structure has been solidified; the landing page now has its dedicated app directory in Django.
 * The next step will be to integrate the login and registration HTML files as Django apps. In parallel, the back-end for user registration will be handled through SQLite. These will both be accomplished (ideally) by the weekend of the 8th of February.
+
+***
+
+## **February 7, 2020**
+
+**ATTENDEES:** 
+
+Muhammad, Adrien
+
+**SUMMARY OF EVENTS:**
+
+* Significant progress has been made with the login and registration features, as well as the comment feature. Database integration for user creation and deletion will be added to reflect the Django-side changes. Front-end styles for the registration page will have to be integrated, ASAP.
+* The goal for next Friday will be to have the image uploading system entirely done. The commenting system should be roughly 80% done by then as well. The profile system (individual profile pages per user, gallery system) will be started after Sprint #2 is complete.
+* As for division of labor, the individual issues will be split per team member once Sprint #3 begins. That being said, to avoid file conflicts on GitHub, all branches will have to pull from master starting from this weekend.
