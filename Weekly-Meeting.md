@@ -117,3 +117,13 @@ Muhammad, Adrien
 * Significant progress has been made with the login and registration features, as well as the comment feature. Database integration for user creation and deletion will be added to reflect the Django-side changes. Front-end styles for the registration page will have to be integrated, ASAP.
 * The goal for next Friday will be to have the image uploading system entirely done. The commenting system should be roughly 80% done by then as well. The profile system (individual profile pages per user, gallery system) will be started after Sprint #2 is complete.
 * As for division of labor, the individual issues will be split per team member once Sprint #3 begins. That being said, to avoid file conflicts on GitHub, all branches will have to pull from master starting from this weekend.
+
+## **February 12, 2020**
+
+### ATTENDEES:
+
+Muhammad, Qandeel, Sarah
+
+### SUMMARY OF EVENTS:
+* We covered this week's progress.  In particular, the picture posting feature has been completed with some minor modifications left to be made. Database features have been discussed.
+* The next step is to make modifications to the home page and fix some template loading issues which were being faced. Also a description of the project needs to be added in the About page and linked to the home page.
