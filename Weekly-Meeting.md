@@ -118,6 +118,8 @@ Muhammad, Adrien
 * The goal for next Friday will be to have the image uploading system entirely done. The commenting system should be roughly 80% done by then as well. The profile system (individual profile pages per user, gallery system) will be started after Sprint #2 is complete.
 * As for division of labor, the individual issues will be split per team member once Sprint #3 begins. That being said, to avoid file conflicts on GitHub, all branches will have to pull from master starting from this weekend.
 
+***
+
 ## **February 12, 2020**
 
 ### ATTENDEES:
@@ -127,3 +129,15 @@ Muhammad, Qandeel, Sarah
 ### SUMMARY OF EVENTS:
 * We covered this week's progress.  In particular, the picture posting feature has been completed with some minor modifications left to be made. Database features have been discussed.
 * The next step is to make modifications to the home page and fix some template loading issues which were being faced. Also a description of the project needs to be added in the About page and linked to the home page.
+
+***
+
+## **February 14, 2020**
+
+### ATTENDEES:
+
+Muhammad, Qandeel, Sarah, Adrien
+
+### SUMMARY OF EVENTS:
+* The template loading issues have been fixed, and the login page has now been completed. As such, the home page is now complete, with the exception of the implementation of some back-end features (likes and commenting). The front-end components are all present.
+* As the deadline for Sprint #3 approaches, our next step will be to complete the front and back-end implementation of each user's personal page, or "gallery". This will be accomplished by creating the front-end template first, then dividing the components to be implemented through tasks/issues.
