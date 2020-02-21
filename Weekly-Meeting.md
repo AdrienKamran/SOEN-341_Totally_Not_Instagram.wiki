@@ -141,3 +141,16 @@ Muhammad, Qandeel, Sarah, Adrien
 ### SUMMARY OF EVENTS:
 * The template loading issues have been fixed, and the login page has now been completed. As such, the home page is now complete, with the exception of the implementation of some back-end features (likes and commenting). The front-end components are all present.
 * As the deadline for Sprint #3 approaches, our next step will be to complete the front and back-end implementation of each user's personal page, or "gallery". This will be accomplished by creating the front-end template first, then dividing the components to be implemented through tasks/issues.
+
+***
+
+## **February 21, 2020**
+
+### ATTENDEES:
+
+Muhammad, Qandeel, Sarah, Adrien
+
+### SUMMARY OF EVENTS:
+* Sprint 3 will require us to have all three core features working and testable using Travis CI. Since Sprint 3 will take place two weeks from now, our goal will be to finish approximately half of our work by next Friday (28th of February).
+* The front-end template for the user profile page will be done in parallel with the back-end database linking users to posts, as well as users to comments. The "like" system's front-end will be implemented in parallel, as well. All of the above goals should be reached by next Friday.
+* The priority will be the user profile page and the comment feature.
