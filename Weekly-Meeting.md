@@ -154,3 +154,16 @@ Muhammad, Qandeel, Sarah, Adrien
 * Sprint 3 will require us to have all three core features working and testable using Travis CI. Since Sprint 3 will take place two weeks from now, our goal will be to finish approximately half of our work by next Friday (28th of February).
 * The front-end template for the user profile page will be done in parallel with the back-end database linking users to posts, as well as users to comments. The "like" system's front-end will be implemented in parallel, as well. All of the above goals should be reached by next Friday.
 * The priority will be the user profile page and the comment feature.
+
+***
+
+## **March 4, 2020**
+
+### ATTENDEES:
+
+Muhammad, Qandeel, Sarah, Adrien (ONLINE MEETING)
+
+### SUMMARY OF EVENTS:
+* Efforts were made to recover lost progress due to a bug during back-end development. As it stands, the work necessary for Sprint 3 will still be complete beforehand, albeit with less buffer time than expected.
+* The front-end for the user gallery / profile page is now complete. In order to have the images display in a way that account for identical width but unpredictable height, a Bootstrap 4 module called Masonry has been implemented. This also reduces the back-end complexity, since all the images can be generated as column elements in one loop.
+* The MTV architecture diagram is now complete, and has been added to the repository for viewing. A version has also been included in the Wiki as its own page. MTV architecture differs only slightly from MVC architecture, since Django's controller comes in the form of a URL dispatcher/router and plays a smaller role than the Django templates themselves.
